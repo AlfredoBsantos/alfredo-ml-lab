@@ -1,0 +1,61 @@
+{
+  "features": [
+    "petal.length",
+    "petal.width"
+  ],
+  "class_labels": [
+    "Iris Setosa",
+    "Iris Versicolor",
+    "Iris Virginica"
+  ],
+  "train_samples": 120,
+  "test_samples": 30,
+  "models": {
+    "knn": {
+      "accuracy": 0.9333,
+      "precision_macro": 0.9444,
+      "recall_macro": 0.9333,
+      "f1_macro": 0.9327,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ]
+    },
+    "neural_network": {
+      "accuracy": 0.9,
+      "precision_macro": 0.9024,
+      "recall_macro": 0.9,
+      "f1_macro": 0.8997,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ]
+    }
+  }
+}
